@@ -1,7 +1,7 @@
 const themeBtn = document.getElementById('themeBtn');
 const root = document.documentElement;
-const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
 const savedTheme = localStorage.getItem('theme');
+const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
 
 if (savedTheme === 'light' || (!savedTheme && prefersLight)) {
   root.classList.add('light');
@@ -27,17 +27,21 @@ const observer = new IntersectionObserver(
 
 document.querySelectorAll('.reveal').forEach((item) => observer.observe(item));
 
-for (const card of document.querySelectorAll('.tilt')) {
-  card.addEventListener('mousemove', (event) => {
-    const rect = card.getBoundingClientRect();
-    const x = event.clientX - rect.left;
-    const y = event.clientY - rect.top;
-    const rotateY = ((x / rect.width) - 0.5) * 10;
-    const rotateX = ((y / rect.height) - 0.5) * -10;
-    card.style.transform = `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-  });
+const supportsHover = window.matchMedia('(hover: hover)').matches;
 
-  card.addEventListener('mouseleave', () => {
-    card.style.transform = 'perspective(800px) rotateX(0deg) rotateY(0deg)';
+if (supportsHover) {
+  document.querySelectorAll('.tilt').forEach((card) => {
+    card.addEventListener('mousemove', (event) => {
+      const rect = card.getBoundingClientRect();
+      const x = event.clientX - rect.left;
+      const y = event.clientY - rect.top;
+      const rotateY = ((x / rect.width) - 0.5) * 9;
+      const rotateX = ((y / rect.height) - 0.5) * -8;
+      card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+    });
+
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
+    });
   });
 }

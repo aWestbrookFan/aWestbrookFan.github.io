@@ -5,62 +5,54 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="前端开发者作品集站点，展示项目、技能和联系方式。"
+      content="前端开发者个人站，展示作品、工程化经验和联系信息。"
     />
-    <title>Shen.dev | Frontend Portfolio</title>
+    <title>James | Frontend Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Syne:wght@700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <div class="noise"></div>
+    <div class="glow glow-left"></div>
+    <div class="glow glow-right"></div>
+
     <header class="site-header" id="top">
-      <a href="#top" class="logo">SHEN.DEV</a>
+      <a href="#top" class="logo">JAMES.WEB</a>
       <nav>
         <a href="#works">Projects</a>
+        <a href="#engineering">Engineering</a>
         <a href="#stack">Stack</a>
-        <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button class="theme-btn" id="themeBtn" aria-label="切换主题">
-        <span>Theme</span>
-      </button>
+      <button class="theme-btn" id="themeBtn" aria-label="切换主题">Theme</button>
     </header>
 
     <main>
       <section class="hero reveal">
         <p class="eyebrow">FRONTEND ENGINEER · SHANGHAI / REMOTE</p>
         <h1>
-          Build Products<br />
-          With <span>Sharp UI</span><br />
-          & Real Performance
+          Youthful UI,<br />
+          Solid <span>Engineering</span>
         </h1>
         <p class="lead">
-          我做的是“有风格 + 跑得快 + 可维护”的前端。这里展示我最喜欢的项目和思路。
+          我擅长把视觉创意和工程质量一起落地：界面要有个性，代码要能扩展，迭代要有速度。
         </p>
         <div class="hero-actions">
-          <a class="btn primary" href="#works">查看项目</a>
-          <a class="btn ghost" href="https://github.com/" target="_blank" rel="noreferrer"
+          <a class="btn primary" href="#works">看项目</a>
+          <a class="btn ghost" href="https://github.com/aWestbrookFan" target="_blank" rel="noreferrer"
             >GitHub</a
           >
         </div>
-        <div class="hero-grid">
-          <article>
-            <h3>20+</h3>
-            <p>已交付项目</p>
-          </article>
-          <article>
-            <h3>95+</h3>
-            <p>Lighthouse 常规分</p>
-          </article>
-          <article>
-            <h3>4 年</h3>
-            <p>前端工程经验</p>
-          </article>
+        <div class="hero-chips">
+          <span>Design System</span>
+          <span>Performance Budgets</span>
+          <span>CI/CD</span>
+          <span>Monorepo</span>
         </div>
       </section>
 
@@ -70,23 +62,52 @@
           <h2>项目精选</h2>
         </div>
         <div class="cards">
-          <article class="card tilt">
-            <div class="tag">Web App</div>
-            <h3>Nova Board</h3>
-            <p>协作看板系统，支持实时同步、拖拽排序和复杂权限模型。</p>
-            <a href="#" aria-label="Nova Board">Case Study</a>
+          <article class="card tilt card-hot">
+            <div class="tag">Vue3 + Vite</div>
+            <h3>Management Console</h3>
+            <p>搭建管理系统脚手架，统一权限、路由、请求层和主题系统，提速多人协作。</p>
+            <a href="https://github.com/aWestbrookFan/vue3-management-system" target="_blank" rel="noreferrer"
+              >View Repo</a
+            >
           </article>
           <article class="card tilt">
-            <div class="tag">E-commerce</div>
-            <h3>Flux Commerce</h3>
-            <p>高转化电商前台，围绕首屏性能和结账流程做了极致优化。</p>
-            <a href="#" aria-label="Flux Commerce">Case Study</a>
+            <div class="tag">工程模板</div>
+            <h3>Create Web Template</h3>
+            <p>沉淀可复用前端项目模板，预置规范、提交校验、构建流程，降低开局成本。</p>
+            <a href="https://github.com/aWestbrookFan/create-web-template" target="_blank" rel="noreferrer"
+              >View Repo</a
+            >
           </article>
           <article class="card tilt">
-            <div class="tag">Design System</div>
-            <h3>Orbit UI</h3>
-            <p>面向多业务线的组件库，落地 token、规范和自动化发布流程。</p>
-            <a href="#" aria-label="Orbit UI">Case Study</a>
+            <div class="tag">体验优化</div>
+            <h3>Growth Landing</h3>
+            <p>围绕首屏体验和动效节奏重构营销页，兼顾活力表达和移动端加载性能。</p>
+            <a href="#contact">Case Detail</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="engineering reveal" id="engineering">
+        <div class="section-head">
+          <p>ENGINEERING</p>
+          <h2>工程化经验</h2>
+        </div>
+        <div class="eng-grid">
+          <article>
+            <h3>规范与质量门禁</h3>
+            <p>ESLint + Stylelint + Commitlint + Husky，提交前自动检查，减少低级错误入库。</p>
+          </article>
+          <article>
+            <h3>构建与发布</h3>
+            <p>Vite 构建分包策略、环境隔离与 GitHub Actions 自动发布，保障交付稳定性。</p>
+          </article>
+          <article>
+            <h3>性能治理</h3>
+            <p>建立 Lighthouse 指标基线、关键路径追踪和资源预算，持续提升访问速度。</p>
+          </article>
+          <article>
+            <h3>组件化复用</h3>
+            <p>抽离业务组件和主题 token，统一交互细节，降低维护成本并提升研发一致性。</p>
           </article>
         </div>
       </section>
@@ -97,39 +118,32 @@
           <h2>技术栈</h2>
         </div>
         <div class="stack-list">
-          <span>TypeScript</span>
-          <span>React</span>
-          <span>Next.js</span>
-          <span>Tailwind</span>
+          <span>JavaScript / TypeScript</span>
+          <span>Vue3 / React</span>
+          <span>Vite / Webpack</span>
+          <span>Pinia / Zustand</span>
           <span>Node.js</span>
-          <span>Framer Motion</span>
           <span>Playwright</span>
-          <span>Vite</span>
+          <span>Vitest</span>
+          <span>GitHub Actions</span>
         </div>
-      </section>
-
-      <section class="about reveal" id="about">
-        <div class="section-head">
-          <p>ABOUT</p>
-          <h2>我的工作方式</h2>
-        </div>
-        <ul>
-          <li>先定义体验目标，再反推技术方案。</li>
-          <li>重视数据指标，持续做性能和可用性回归。</li>
-          <li>组件和规范先行，避免“后期大重构”。</li>
-        </ul>
       </section>
 
       <section class="contact reveal" id="contact">
-        <h2>想一起做点酷东西？</h2>
-        <p>如果你在做有挑战的产品，欢迎直接联系我。</p>
-        <a class="btn primary" href="mailto:yourname@email.com">发邮件</a>
+        <h2>想做更有冲击力的前端体验？</h2>
+        <p>欢迎交流项目合作、远程机会或工程化建设需求。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="mailto:yourname@email.com">Email Me</a>
+          <a class="btn ghost" href="https://github.com/aWestbrookFan" target="_blank" rel="noreferrer"
+            >Follow GitHub</a
+          >
+        </div>
       </section>
     </main>
 
     <footer>
-      <p>© <span id="year"></span> Shen.dev</p>
-      <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+      <p>© <span id="year"></span> James · Built with HTML/CSS/JS</p>
+      <a href="https://github.com/aWestbrookFan" target="_blank" rel="noreferrer">@aWestbrookFan</a>
     </footer>
 
     <script src="./script.js"></script>
